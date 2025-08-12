@@ -1,0 +1,10 @@
+@charset "utf-8";
+
+@font-face {
+    font-family: 'TimesNewRoman';
+    src: url(../font/TimesNewerRoman-Regular.woff) format("woff");
+    font-weight: 400;
+    font-style: normal;
+}
+
+
